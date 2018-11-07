@@ -2,10 +2,10 @@ Welcome to the Machine-Learning wiki!
 
 `K_means Result`
 
-![Result](https://drive.google.com/file/d/1mWsLDkHX22l0RYOaP5nAfegBBHk3oV-S/view?usp=sharing)
+![Result](https://github.com/WilliamFJYang/Machine-Learning/blob/master/K_means_result.png?raw=true)
 
 `KNN Result`
 
-![Result](https://drive.google.com/file/d/1-Qsjj-mNolwBbbeAa6xrdPYaKAgmMd2I/view?usp=sharing)
+![Result](https://github.com/WilliamFJYang/Machine-Learning/blob/master/KNN_results.png?raw=true)
 
-![Data](https://drive.google.com/file/d/1-l1SgcFqPYOVzGwLqL0J31jOzLnuk0Hf/view?usp=sharing)
+![Data](https://github.com/WilliamFJYang/Machine-Learning/blob/master/KNN_results_data.png?raw=true)
